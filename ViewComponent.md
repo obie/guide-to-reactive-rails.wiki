@@ -1,0 +1,2 @@
+## Caching
+At the moment [there are challenges](https://github.com/github/view_component/issues/234) requiring workarounds to using ViewComponents inside of a typical Rails fragment caching scheme. The reason is that rendering components is somewhat new to Rails, and it does not yet know how to "notice" that the source code of a view component's ruby file or associated template has changed. This stands in contrast to the way that Rails handles view partials.
